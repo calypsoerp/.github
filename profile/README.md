@@ -19,8 +19,8 @@ Calypso ERP enables manufacturers to manage:
 Our platform is built using modern, scalable technologies:
 
 - .NET and C#
-- PostgreSQL and SQL Server
-- React
+- PostgreSQL and SQL Server (EF Core)
+- React and TypeScript
 - Linux cloud infrastructure
 
 ## Learn More
